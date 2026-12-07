@@ -10,8 +10,7 @@
 
 Me chamo **Guilherme Nezio**, tenho 21 anos e sou natural de Minas Gerais. Concluí minha graduação em Análise e Desenvolvimento de Sistemas pela **FIAP**. Sou apaixonado por tecnologia, com foco em **Desenvolvimento Web**, **IA / Machine Learning** e **DevOps / Cloud**.
 
-Atualmente trabalho com tecnologias como **Python**, **JavaScript** e **React**, sempre buscando aprender e evoluir. Meu objetivo é conquistar minha primeira oportunidade como estagiário, colocando em prática tudo que venho desenvolvendo.
-
+Atualmente trabalho com tecnologias como **Python**, **JavaScript** e **React**, sempre buscando aprender e evoluir.
 
 <p align="left">
   <a href="https://github.com/NEZIO1?tab=followers">
